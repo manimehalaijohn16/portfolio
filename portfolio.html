@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manimehalai L — Software Developer</title>
+    <meta name="description"
+        content="Junior Software Developer specializing in Full Stack MERN, Mobile Apps, and AI systems.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav id="navbar" role="navigation" aria-label="Main navigation">
+        <div class="container">
+            <div class="nav-inner">
+                <a href="#hero" class="nav-logo">Welcome</a>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <button class="theme-btn" id="themeToggle" aria-label="Toggle theme">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                             stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                        </svg>
+                    </button>
+                    <div class="hamburger" id="hamburger" aria-label="Open menu" role="button" tabindex="0">
+                        <span></span><span></span><span></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#about" class="mobile-link">About</a>
+        <a href="#skills" class="mobile-link">Skills</a>
+        <a href="#projects" class="mobile-link">Projects</a>
+        <a href="#experience" class="mobile-link">Experience</a>
+        <a href="#education" class="mobile-link">Education</a>
+        <a href="#contact" class="mobile-link">Contact</a>
+    </div>
+
+    <!-- HERO -->
+    <section id="hero">
+        <div class="hero-bg">
+            <div class="hero-noise"></div>
+            <div class="hero-grid"></div>
+            <div class="hero-orb hero-orb-1"></div>
+            <div class="hero-orb hero-orb-2"></div>
+            <div class="hero-orb hero-orb-3"></div>
+        </div>
+        <div class="container">
+            <div class="hero-inner">
+
+                <!-- Left Column: Content -->
+                <div class="hero-content">
+                    <h1 class="hero-name">
+                        Hi, I'm <span class="grad-text">Manimehalai</span><br>
+                        Developing the <span class="grad-text">Future.</span>
+                    </h1>
+                    <p class="hero-title">Junior Software Developer at Cybervault Innovations and Technologies Pvt. Ltd. | Specialized in Full Stack, Mobile Apps & AI.</p>
+
+                    <!-- Stats row -->
+                    <div class="hero-stats-row">
+                        <div class="hero-stat">
+                            <div class="stat-num grad-text">07+</div>
+                            <div class="stat-label">Projects</div>
+                        </div>
+                        <div class="hero-stat-divider"></div>
+                        <div class="hero-stat">
+                            <div class="stat-num grad-text">02+</div>
+                            <div class="stat-label">Internships</div>
+                        </div>
+                    </div>
+
+                    <!-- CTAs -->
+                    <div class="hero-cta">
+                        <a href="#projects" class="btn-primary">Explore Work <span class="btn-arrow"><svg
+                                    xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <line x1="12" y1="5" x2="12" y2="19"></line>
+                                    <polyline points="19 12 12 19 5 12"></polyline>
+                                </svg></span></a>
+                        <button onclick="downloadResume()" class="btn-outline btn-resume">
+                            Download Resume
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                                <polyline points="7 10 12 15 17 10" />
+                                <line x1="12" y1="15" x2="12" y2="3" />
+                            </svg>
+                        </button>
+                    </div>
+
+                </div>
+
+                <!-- Right Column: Profile Image -->
+                <div class="hero-image-container">
+                    <div class="hero-profile-image-wrap">
+                        <img src="image/profile.jpg" alt="Manimehalai L" class="hero-profile-img">
+                        <div class="hero-profile-glow"></div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        <div class="scroll-hint">
+            <div class="scroll-line"></div>
+            SCROLL
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="reveal-left">
+                    <span class="section-label">Who I Am</span>
+                    <h2 class="section-title">Crafting<br>Digital <span class="grad-text">Experiences</span></h2>
+                    <p>I'm Manimehalai L, a Junior Software Developer at Cybervault Innovations and Technologies Pvt. Ltd. I graduated with a B.E. in Computer Science Engineering from Ramco Institute of Technology in 2025. I thrive at the intersection of full-stack engineering, mobile development, and artificial intelligence.</p>
+                    <p>From building cross-platform React Native applications to developing NLP-driven resume screening systems, I focus on transforming complex, modern requirements into secure, high-performance digital experiences.</p>
+                    <p>With hands-on experience across React Native, TypeScript, MERN stack, Python, and machine learning models, I'm passionate about engineering scalable systems that deliver impact and trust.</p>
+                </div>
+                <div class="reveal-right">
+                    <div class="about-img-wrap">
+                        <div class="about-values">
+                            <div class="about-value">
+                                <div class="value-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <div class="value-text">Security First</div>
+                                    <div class="value-sub">Building with trust at the core</div>
+                                </div>
+                            </div>
+                            <div class="about-value">
+                                <div class="value-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <div class="value-text">Performance</div>
+                                    <div class="value-sub">Optimized for scale</div>
+                                </div>
+                            </div>
+                            <div class="about-value">
+                                <div class="value-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <rect x="4" y="4" width="16" height="16" rx="2" ry="2" />
+                                        <rect x="9" y="9" width="6" height="6" />
+                                        <path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 15h3M1 9h3M1 15h3" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <div class="value-text">AI & ML</div>
+                                    <div class="value-sub">Intelligent solutions</div>
+                                </div>
+                            </div>
+                            <div class="about-value">
+                                <div class="value-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <polygon points="12 2 2 7 12 12 22 7 12 2" />
+                                        <polyline points="2 17 12 22 22 17" />
+                                        <polyline points="2 12 12 17 22 12" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <div class="value-text">Full Stack</div>
+                                    <div class="value-sub">End-to-end ownership</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+        <div class="container">
+            <div class="reveal">
+                <span class="section-label">Technical Expertise</span>
+                <h2 class="section-title">Skills &amp; <span class="grad-text">Technologies</span></h2>
+                <p class="section-sub">A curated toolkit built through real-world projects and internships.</p>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category reveal delay-1">
+                    <div class="skill-cat-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="16 18 22 12 16 6"></polyline>
+                            <polyline points="8 6 2 12 8 18"></polyline>
+                        </svg>
+                    </div>
+                    <div class="skill-cat-title">Languages</div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">TypeScript</span>
+                        <span class="skill-tag">Java</span>
+                        <span class="skill-tag">SQL</span>
+                        <span class="skill-tag">C</span>
+                    </div>
+                </div>
+                <div class="skill-category reveal delay-2">
+                    <div class="skill-cat-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="2" />
+                            <path d="M12 5c6.627 0 12 1.567 12 3.5S18.627 12 12 12 0 10.433 0 8.5 5.373 5 12 5z" />
+                            <path d="M12 12c6.627 0 12 1.567 12 3.5S18.627 19 12 19 0 17.433 0 15.5 5.373 12 12 12z" />
+                        </svg>
+                    </div>
+                    <div class="skill-cat-title">Frontend</div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">React.js</span>
+                        <span class="skill-tag">React Native</span>
+                        <span class="skill-tag">Redux Toolkit</span>
+                        <span class="skill-tag">HTML5</span>
+                        <span class="skill-tag">CSS3</span>
+                        <span class="skill-tag">Responsive Design</span>
+                    </div>
+                </div>
+                <div class="skill-category reveal delay-3">
+                    <div class="skill-cat-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
+                        </svg>
+                    </div>
+                    <div class="skill-cat-title">Backend</div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">Express.js</span>
+                        <span class="skill-tag">FastAPI / Flask</span>
+                        <span class="skill-tag">REST APIs</span>
+                        <span class="skill-tag">MongoDB</span>
+                        <span class="skill-tag">MySQL</span>
+                    </div>
+                </div>
+                <div class="skill-category reveal delay-4">
+                    <div class="skill-cat-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 20h.01" />
+                            <rect x="4" y="4" width="16" height="12" rx="2" ry="2" />
+                            <path d="M12 20v2" />
+                            <path d="M8 22h8" />
+                        </svg>
+                    </div>
+                    <div class="skill-cat-title">AI & Security</div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">NLP</span>
+                        <span class="skill-tag">OpenCV</span>
+                        <span class="skill-tag">CNN</span>
+                        <span class="skill-tag">AES-256</span>
+                        <span class="skill-tag">IPFS</span>
+                        <span class="skill-tag">Blockchain</span>
+                        <span class="skill-tag">DWT</span>
+                    </div>
+                </div>
+                <div class="skill-category reveal delay-5">
+                    <div class="skill-cat-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 20h.01" />
+                            <rect x="4" y="4" width="16" height="12" rx="2" ry="2" />
+                            <path d="M12 20v2" />
+                            <path d="M8 22h8" />
+                        </svg>
+                    </div>
+                    <div class="skill-cat-title">Design & Tools</div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">UI/UX Design</span>
+                        <span class="skill-tag">Selenium</span>
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">Figma</span>
+                    </div>
+                </div>
+                <div class="skill-category reveal delay-6">
+                    <div class="skill-cat-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="18" y1="20" x2="18" y2="10" />
+                            <line x1="12" y1="20" x2="12" y2="4" />
+                            <line x1="6" y1="20" x2="6" y2="14" />
+                        </svg>
+                    </div>
+                    <div class="skill-cat-title">Data & Analytics</div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Big Data</span>
+                        <span class="skill-tag">Computer Networking</span>
+                        <span class="skill-tag">SQL Optimization</span>
+                        <span class="skill-tag">Data Pipelines</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+        <div class="container">
+            <div class="reveal">
+                <span class="section-label">Featured Work</span>
+                <h2 class="section-title">Selected <span class="grad-text">Projects</span></h2>
+                <p class="section-sub">Each project reflects a commitment to security, performance, and elegant
+                    engineering.</p>
+            </div>
+            <div class="projects-grid" id="projectsGrid">
+                <!-- Cards injected by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section">
+        <div class="container">
+            <div class="reveal" style="text-align:center; margin-bottom:4rem;">
+                <span class="section-label" style="justify-content:center;">Career Journey</span>
+                <h2 class="section-title">Work <span class="grad-text">Experience</span></h2>
+                <p class="section-sub" style="margin:0.5rem auto 0; max-width:480px;">Hover to reveal my story at each
+                    role.</p>
+            </div>
+            <div class="exp-cards-grid" id="expCardsGrid">
+                <!-- Injected by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section">
+        <div class="container">
+            <div class="reveal">
+                <span class="section-label">Academic Background</span>
+                <h2 class="section-title">Education &amp; <span class="grad-text">Certifications</span></h2>
+                <p class="section-sub">A foundation built on rigorous academics and continuous learning.</p>
+            </div>
+            <div class="edu-grid">
+                <div class="edu-card reveal-scale delay-1">
+                    <div class="edu-degree">B.E (Computer Science & Engineering)</div>
+                    <div class="edu-institution">Ramco Institute of Technology</div>
+                    <div class="edu-year">2021 – 2025</div>
+                </div>
+                <div class="edu-card reveal-scale delay-2">
+                    <div class="edu-degree">Higher Secondary Certificate (HSC)</div>
+                    <div class="edu-institution">Kshatriya Girls Higher Secondary School</div>
+                    <div class="edu-year">2020 – 2021</div>
+                </div>
+            </div>
+            <h3 class="cert-title reveal">Certifications</h3>
+            <div class="cert-grid" id="certGrid">
+                <!-- Injected by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+        <div class="container">
+            <div class="reveal" style="text-align:center; margin-bottom:3rem;">
+                <span class="section-label" style="justify-content:center;">Get In Touch</span>
+                <h2 class="section-title">Let's <span class="grad-text">Connect</span></h2>
+            </div>
+            <div class="contact-center reveal">
+                <!-- 4 contact method cards in a row -->
+                <div class="contact-cards-row">
+                    <a href="tel:6380231903" target="_blank" rel="noopener noreferrer" class="contact-method-card">
+                        <span class="cmc-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path
+                                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                                </path>
+                            </svg>
+                        </span>
+                        <div class="cmc-label">Phone</div>
+                        <div class="cmc-value">6380231903</div>
+                    </a>
+                    <a href="mailto:manimehalaijohn@gmail.com" target="_blank" rel="noopener noreferrer"
+                        class="contact-method-card">
+                        <span class="cmc-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
+                                </path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                        </span>
+                        <div class="cmc-label">Email</div>
+                        <div class="cmc-value">manimehalaijohn@gmail.com</div>
+                    </a>
+                    <a href="https://www.linkedin.com/in/manimehalai" target="_blank" rel="noopener noreferrer"
+                        class="contact-method-card">
+                        <span class="cmc-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path
+                                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
+                                </path>
+                                <rect x="2" y="9" width="4" height="12"></rect>
+                                <circle cx="4" cy="4" r="2"></circle>
+                            </svg>
+                        </span>
+                        <div class="cmc-label">LinkedIn</div>
+                        <div class="cmc-value">linkedin.com/in/manimehalai</div>
+                    </a>
+                    <a href="https://github.com/Manimehalaijohn" target="_blank" rel="noopener noreferrer"
+                        class="contact-method-card">
+                        <span class="cmc-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path
+                                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                                </path>
+                            </svg>
+                        </span>
+                        <div class="cmc-label">GitHub</div>
+                        <div class="cmc-value">github.com/manimehalai</div>
+                    </a>
+                </div>
+                <!-- Centered glass form -->
+                <div class="contact-form-card">
+                    <div class="contact-form-title">Send a Message ✦</div>
+                    <div class="contact-form-sub">Whether you have an opportunity, a project idea, or just want to say
+                        hello — I'd love to hear from you.</div>
+                    <div id="contactForm">
+                        <div class="contact-form-inner">
+                            <div class="form-group">
+                                <label class="form-label" for="name">Your Name</label>
+                                <input type="text" id="name" class="form-input">
+                                <div class="form-error" id="nameErr">Please enter your name</div>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="email">Email Address</label>
+                                <input type="email" id="email" class="form-input">
+                                <div class="form-error" id="emailErr">Please enter a valid email</div>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="message">Message</label>
+                                <textarea id="message" class="form-textarea"></textarea>
+                                <div class="form-error" id="msgErr">Please enter a message</div>
+                            </div>
+                        </div>
+                        <button type="button" class="submit-btn" id="submitBtn" onclick="submitForm()">Send Message
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" style="margin-left:0.5rem;">
+                                <line x1="22" y1="2" x2="11" y2="13"></line>
+                                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                            </svg></button>
+                    </div>
+                    <div class="form-success" id="formSuccess">
+                        <div style="color:var(--primary);margin-bottom:0.75rem">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path
+                                    d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z">
+                                </path>
+                                <path d="m5 3 1 1"></path>
+                                <path d="m19 21 1 1"></path>
+                                <path d="m5 21 1-1"></path>
+                                <path d="m19 3 1-1"></path>
+                            </svg>
+                        </div>
+                        <div>Message sent! I'll get back to you soon.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- MODAL -->
+    <div class="modal-overlay" id="modal" role="dialog" aria-modal="true" aria-label="Project details">
+        <div class="modal-box" id="modalBox">
+            <button class="modal-close" id="modalClose" aria-label="Close modal">✕</button>
+            <div class="modal-carousel" id="modalCarousel"></div>
+            <div class="modal-content" id="modalContent"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
